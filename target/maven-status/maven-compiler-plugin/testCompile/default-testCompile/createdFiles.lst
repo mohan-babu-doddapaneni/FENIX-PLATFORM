@@ -1,0 +1,8 @@
+com\fenix\platform\service\OrganizationServiceTest.class
+com\fenix\platform\service\OrganizationServiceTest$CreateOrganizationTests.class
+com\fenix\platform\service\OrganizationServiceTest$ListOrganizationsTests.class
+com\fenix\platform\service\OrganizationServiceTest$DeleteOrganizationTests.class
+com\fenix\platform\service\OrganizationServiceTest$UpdateOrganizationTests.class
+com\fenix\platform\service\OrganizationServiceTest$PatchOrganizationTests.class
+com\fenix\platform\service\OrganizationServiceTest$GetOrganizationTests.class
+com\fenix\platform\controller\OrderControllerTest.class
